@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFT 시즌 17 - 우주의 신들 (Space Gods) | 종합 가이드</title>
+    <meta name="description" content="TFT 시즌 17 우주의 신들(Space Gods) 종합 가이드. 모든 챔피언, 시너지, 증강체, 아이템, 신들의 성역 시스템 정보를 한눈에 확인하세요.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Stars Background -->
+    <div class="stars-container" id="starsContainer"></div>
+    <div class="nebula-overlay"></div>
+
+
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-brand">
+            <span class="nav-logo">⟐</span>
+            <span class="nav-title">TFT S17</span>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#hero" class="nav-link active" data-section="hero">홈</a>
+            <a href="#gods" class="nav-link" data-section="gods">신들의 성역</a>
+            <a href="#champions" class="nav-link" data-section="champions">챔피언</a>
+            <a href="#synergies" class="nav-link" data-section="synergies">시너지</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="메뉴 토글">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">SEASON 17</div>
+            <h1 class="hero-title">
+                <span class="hero-title-sub">TEAMFIGHT TACTICS</span>
+                <span class="hero-title-main">우주의 신들</span>
+                <span class="hero-title-en">SPACE GODS</span>
+            </h1>
+            <p class="hero-desc">신들의 성역에서 우주의 힘을 빌려 전장을 지배하세요.<br>모든 챔피언, 시너지, 신들의 성역 정보를 한눈에 확인할 수 있습니다.</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-num">9</span>
+                    <span class="hero-stat-label">우주의 신</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num">60</span>
+                    <span class="hero-stat-label">챔피언</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num">23</span>
+                    <span class="hero-stat-label">시너지</span>
+                </div>
+            </div>
+            <a href="#gods" class="hero-cta">성역 입장하기 ▾</a>
+        </div>
+        <div class="hero-orb"></div>
+    </section>
+
+    <!-- Gods / Realm of the Gods Section -->
+    <section class="section" id="gods">
+        <div class="section-header">
+            <h2 class="section-title">신들의 성역</h2>
+            <p class="section-subtitle">Realm of the Gods — 기존 회전초밥을 대체하는 새로운 핵심 시스템</p>
+        </div>
+        <div class="gods-intro">
+            <div class="gods-info-card">
+                <h3>🌌 시스템 개요</h3>
+                <p>시즌 17에서는 기존의 공동 선택(회전초밥)이 <strong>신들의 성역</strong>으로 대체됩니다. 게임 시작 시 무작위로 선택된 <strong>9명의 신</strong> 중 2명이 등장하며, 스테이지 2-4, 3-4, 4-4에서 신의 선물 중 하나를 선택합니다.</p>
+            </div>
+            <div class="gods-info-card">
+                <h3>⚡ 신의 축복 (God Boon)</h3>
+                <p>같은 신을 <strong>2번 이상</strong> 선택하면 해당 신과 정렬되며, 스테이지 <strong>4-7</strong>에서 강력한 <strong>신의 축복</strong>을 받습니다. 이후에도 해당 신으로부터 지속적인 보상을 얻습니다.</p>
+            </div>
+        </div>
+        <div class="gods-grid" id="godsGrid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- Champions Section -->
+    <section class="section" id="champions">
+        <div class="section-header">
+            <h2 class="section-title">챔피언</h2>
+            <p class="section-subtitle">우주의 신들 시즌에 등장하는 모든 기물을 코스트별로 확인하세요</p>
+        </div>
+        <div class="filter-bar" id="champFilter">
+            <button class="filter-btn active" data-cost="all">전체</button>
+            <button class="filter-btn cost-1" data-cost="1">1 코스트</button>
+            <button class="filter-btn cost-2" data-cost="2">2 코스트</button>
+            <button class="filter-btn cost-3" data-cost="3">3 코스트</button>
+            <button class="filter-btn cost-4" data-cost="4">4 코스트</button>
+            <button class="filter-btn cost-5" data-cost="5">5 코스트</button>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="champSearch" placeholder="챔피언 이름 또는 시너지로 검색..." class="search-input">
+        </div>
+        <div class="champions-grid" id="championsGrid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- Synergies Section -->
+    <section class="section" id="synergies">
+        <div class="section-header">
+            <h2 class="section-title">시너지</h2>
+            <p class="section-subtitle">오리진과 클래스 시너지의 활성화 단계와 효과를 확인하세요</p>
+        </div>
+        <div class="filter-bar" id="synergyFilter">
+            <button class="filter-btn active" data-type="all">전체</button>
+            <button class="filter-btn" data-type="origin">오리진</button>
+            <button class="filter-btn" data-type="class">클래스</button>
+        </div>
+        <div class="synergies-grid" id="synergiesGrid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- Augments and Items Sections Hidden (Data kept in data.js) -->
+    <!-- 
+    <section class="section" id="augments" style="display:none">...</section>
+    <section class="section" id="items" style="display:none">...</section>
+    -->
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">TFT 시즌 17: 우주의 신들 (Space Gods) 종합 가이드</p>
+            <p class="footer-disclaimer">이 사이트는 팬 제작 사이트이며, Riot Games와 공식 제휴 관계가 아닙니다.<br>모든 게임 콘텐츠의 저작권은 Riot Games에 있습니다.</p>
+            <p class="footer-patch">패치 17.1 기준 · 2026년 4월 15일 라이브 서버 출시</p>
+        </div>
+    </footer>
+
+    <!-- Champion Detail Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="champModal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content" id="modalContent">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
