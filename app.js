@@ -19,11 +19,11 @@ document.addEventListener('DOMContentLoaded', () => {
 function initStars() {
     const container = document.getElementById('starsContainer');
     const starCount = 200;
-    
+
     for (let i = 0; i < starCount; i++) {
         const star = document.createElement('div');
         star.classList.add('star');
-        
+
         const size = Math.random() * 2.5 + 0.5;
         star.style.width = `${size}px`;
         star.style.height = `${size}px`;
@@ -32,13 +32,13 @@ function initStars() {
         star.style.setProperty('--duration', `${Math.random() * 4 + 2}s`);
         star.style.setProperty('--max-opacity', `${Math.random() * 0.6 + 0.3}`);
         star.style.animationDelay = `${Math.random() * 5}s`;
-        
+
         // Some stars have color
         if (Math.random() > 0.85) {
             const colors = ['#7b61ff', '#c471ed', '#12d8fa', '#f7c948'];
             star.style.background = colors[Math.floor(Math.random() * colors.length)];
         }
-        
+
         container.appendChild(star);
     }
 }
@@ -66,7 +66,7 @@ function initNavigation() {
 
     // Active link tracking
     const sections = document.querySelectorAll('.section, .hero-section');
-    
+
     const observerOptions = {
         root: null,
         rootMargin: '-100px 0px -50% 0px',
@@ -103,7 +103,7 @@ function renderChampions(filterCost = 'all', searchQuery = '') {
 
     const champs = TFT_DATA.champions.filter(c => {
         const costMatch = filterCost === 'all' || c.cost === parseInt(filterCost);
-        const searchMatch = searchQuery === '' || 
+        const searchMatch = searchQuery === '' ||
             c.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
             c.nameKr.includes(searchQuery) ||
             c.traits.some(t => t.toLowerCase().includes(searchQuery.toLowerCase()));
@@ -347,7 +347,7 @@ function initFilters() {
 function initSearch() {
     const searchInput = document.getElementById('champSearch');
     let debounceTimer;
-    
+
     searchInput.addEventListener('input', () => {
         clearTimeout(debounceTimer);
         debounceTimer = setTimeout(() => {

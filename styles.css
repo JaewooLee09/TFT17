@@ -108,8 +108,17 @@ body {
 }
 
 @keyframes twinkle {
-    0%, 100% { opacity: 0.1; transform: scale(0.8); }
-    50% { opacity: var(--max-opacity); transform: scale(1.2); }
+
+    0%,
+    100% {
+        opacity: 0.1;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: var(--max-opacity);
+        transform: scale(1.2);
+    }
 }
 
 .nebula-overlay {
@@ -166,8 +175,15 @@ body {
 }
 
 @keyframes logoFloat {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-3px); }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
 }
 
 .nav-title {
@@ -262,8 +278,15 @@ body {
 }
 
 @keyframes badgePulse {
-    0%, 100% { box-shadow: 0 0 10px rgba(18, 216, 250, 0.1); }
-    50% { box-shadow: 0 0 25px rgba(18, 216, 250, 0.3); }
+
+    0%,
+    100% {
+        box-shadow: 0 0 10px rgba(18, 216, 250, 0.1);
+    }
+
+    50% {
+        box-shadow: 0 0 25px rgba(18, 216, 250, 0.3);
+    }
 }
 
 .hero-title {
@@ -380,9 +403,19 @@ body {
 }
 
 @keyframes orbFloat {
-    0%, 100% { transform: translate(-50%, -50%) scale(1); }
-    33% { transform: translate(-48%, -52%) scale(1.05); }
-    66% { transform: translate(-52%, -48%) scale(0.95); }
+
+    0%,
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    33% {
+        transform: translate(-48%, -52%) scale(1.05);
+    }
+
+    66% {
+        transform: translate(-52%, -48%) scale(0.95);
+    }
 }
 
 /* --- Section Commons --- */
@@ -455,15 +488,45 @@ body {
     box-shadow: 0 0 15px rgba(123, 97, 255, 0.2);
 }
 
-.filter-btn.cost-1.active { border-color: var(--cost-1); background: rgba(158, 158, 158, 0.2); }
-.filter-btn.cost-2.active { border-color: var(--cost-2); background: rgba(76, 175, 80, 0.2); }
-.filter-btn.cost-3.active { border-color: var(--cost-3); background: rgba(33, 150, 243, 0.2); }
-.filter-btn.cost-4.active { border-color: var(--cost-4); background: rgba(171, 71, 188, 0.2); }
-.filter-btn.cost-5.active { border-color: var(--cost-5); background: rgba(247, 201, 72, 0.2); }
+.filter-btn.cost-1.active {
+    border-color: var(--cost-1);
+    background: rgba(158, 158, 158, 0.2);
+}
 
-.filter-btn.aug-silver.active { border-color: var(--aug-silver); background: rgba(176, 190, 197, 0.2); }
-.filter-btn.aug-gold.active { border-color: var(--aug-gold); background: rgba(255, 213, 79, 0.2); }
-.filter-btn.aug-prismatic.active { border-color: #ab47bc; background: rgba(171, 71, 188, 0.2); }
+.filter-btn.cost-2.active {
+    border-color: var(--cost-2);
+    background: rgba(76, 175, 80, 0.2);
+}
+
+.filter-btn.cost-3.active {
+    border-color: var(--cost-3);
+    background: rgba(33, 150, 243, 0.2);
+}
+
+.filter-btn.cost-4.active {
+    border-color: var(--cost-4);
+    background: rgba(171, 71, 188, 0.2);
+}
+
+.filter-btn.cost-5.active {
+    border-color: var(--cost-5);
+    background: rgba(247, 201, 72, 0.2);
+}
+
+.filter-btn.aug-silver.active {
+    border-color: var(--aug-silver);
+    background: rgba(176, 190, 197, 0.2);
+}
+
+.filter-btn.aug-gold.active {
+    border-color: var(--aug-gold);
+    background: rgba(255, 213, 79, 0.2);
+}
+
+.filter-btn.aug-prismatic.active {
+    border-color: #ab47bc;
+    background: rgba(171, 71, 188, 0.2);
+}
 
 /* --- Search Bar --- */
 .search-bar {
@@ -525,11 +588,25 @@ body {
     opacity: 0.8;
 }
 
-.champ-card[data-cost="1"]::before { background: var(--cost-1); }
-.champ-card[data-cost="2"]::before { background: var(--cost-2); }
-.champ-card[data-cost="3"]::before { background: var(--cost-3); }
-.champ-card[data-cost="4"]::before { background: var(--cost-4); }
-.champ-card[data-cost="5"]::before { background: var(--cost-5); }
+.champ-card[data-cost="1"]::before {
+    background: var(--cost-1);
+}
+
+.champ-card[data-cost="2"]::before {
+    background: var(--cost-2);
+}
+
+.champ-card[data-cost="3"]::before {
+    background: var(--cost-3);
+}
+
+.champ-card[data-cost="4"]::before {
+    background: var(--cost-4);
+}
+
+.champ-card[data-cost="5"]::before {
+    background: var(--cost-5);
+}
 
 .champ-card:hover {
     transform: translateY(-4px);
@@ -537,11 +614,30 @@ body {
     box-shadow: var(--shadow-card);
 }
 
-.champ-card[data-cost="1"]:hover { border-color: var(--cost-1); box-shadow: 0 8px 30px rgba(158, 158, 158, 0.15); }
-.champ-card[data-cost="2"]:hover { border-color: var(--cost-2); box-shadow: 0 8px 30px rgba(76, 175, 80, 0.15); }
-.champ-card[data-cost="3"]:hover { border-color: var(--cost-3); box-shadow: 0 8px 30px rgba(33, 150, 243, 0.15); }
-.champ-card[data-cost="4"]:hover { border-color: var(--cost-4); box-shadow: 0 8px 30px rgba(171, 71, 188, 0.15); }
-.champ-card[data-cost="5"]:hover { border-color: var(--cost-5); box-shadow: 0 8px 30px rgba(247, 201, 72, 0.15); }
+.champ-card[data-cost="1"]:hover {
+    border-color: var(--cost-1);
+    box-shadow: 0 8px 30px rgba(158, 158, 158, 0.15);
+}
+
+.champ-card[data-cost="2"]:hover {
+    border-color: var(--cost-2);
+    box-shadow: 0 8px 30px rgba(76, 175, 80, 0.15);
+}
+
+.champ-card[data-cost="3"]:hover {
+    border-color: var(--cost-3);
+    box-shadow: 0 8px 30px rgba(33, 150, 243, 0.15);
+}
+
+.champ-card[data-cost="4"]:hover {
+    border-color: var(--cost-4);
+    box-shadow: 0 8px 30px rgba(171, 71, 188, 0.15);
+}
+
+.champ-card[data-cost="5"]:hover {
+    border-color: var(--cost-5);
+    box-shadow: 0 8px 30px rgba(247, 201, 72, 0.15);
+}
 
 .champ-icon {
     width: 64px;
@@ -564,11 +660,35 @@ body {
     border-radius: 50%;
 }
 
-.champ-card[data-cost="1"] .champ-icon { background: rgba(158, 158, 158, 0.15); border: 2px solid rgba(158, 158, 158, 0.3); color: var(--cost-1); }
-.champ-card[data-cost="2"] .champ-icon { background: rgba(76, 175, 80, 0.15); border: 2px solid rgba(76, 175, 80, 0.3); color: var(--cost-2); }
-.champ-card[data-cost="3"] .champ-icon { background: rgba(33, 150, 243, 0.15); border: 2px solid rgba(33, 150, 243, 0.3); color: var(--cost-3); }
-.champ-card[data-cost="4"] .champ-icon { background: rgba(171, 71, 188, 0.15); border: 2px solid rgba(171, 71, 188, 0.3); color: var(--cost-4); }
-.champ-card[data-cost="5"] .champ-icon { background: rgba(247, 201, 72, 0.15); border: 2px solid rgba(247, 201, 72, 0.3); color: var(--cost-5); }
+.champ-card[data-cost="1"] .champ-icon {
+    background: rgba(158, 158, 158, 0.15);
+    border: 2px solid rgba(158, 158, 158, 0.3);
+    color: var(--cost-1);
+}
+
+.champ-card[data-cost="2"] .champ-icon {
+    background: rgba(76, 175, 80, 0.15);
+    border: 2px solid rgba(76, 175, 80, 0.3);
+    color: var(--cost-2);
+}
+
+.champ-card[data-cost="3"] .champ-icon {
+    background: rgba(33, 150, 243, 0.15);
+    border: 2px solid rgba(33, 150, 243, 0.3);
+    color: var(--cost-3);
+}
+
+.champ-card[data-cost="4"] .champ-icon {
+    background: rgba(171, 71, 188, 0.15);
+    border: 2px solid rgba(171, 71, 188, 0.3);
+    color: var(--cost-4);
+}
+
+.champ-card[data-cost="5"] .champ-icon {
+    background: rgba(247, 201, 72, 0.15);
+    border: 2px solid rgba(247, 201, 72, 0.3);
+    color: var(--cost-5);
+}
 
 .champ-name {
     font-family: 'Exo 2', sans-serif;
@@ -591,11 +711,25 @@ body {
     margin-bottom: 8px;
 }
 
-.champ-card[data-cost="1"] .champ-cost { color: var(--cost-1); }
-.champ-card[data-cost="2"] .champ-cost { color: var(--cost-2); }
-.champ-card[data-cost="3"] .champ-cost { color: var(--cost-3); }
-.champ-card[data-cost="4"] .champ-cost { color: var(--cost-4); }
-.champ-card[data-cost="5"] .champ-cost { color: var(--cost-5); }
+.champ-card[data-cost="1"] .champ-cost {
+    color: var(--cost-1);
+}
+
+.champ-card[data-cost="2"] .champ-cost {
+    color: var(--cost-2);
+}
+
+.champ-card[data-cost="3"] .champ-cost {
+    color: var(--cost-3);
+}
+
+.champ-card[data-cost="4"] .champ-cost {
+    color: var(--cost-4);
+}
+
+.champ-card[data-cost="5"] .champ-cost {
+    color: var(--cost-5);
+}
 
 .champ-traits {
     display: flex;
@@ -641,8 +775,13 @@ body {
     border-radius: 16px 0 0 16px;
 }
 
-.synergy-card[data-type="origin"]::after { background: var(--grad-cosmic); }
-.synergy-card[data-type="class"]::after { background: var(--grad-nova); }
+.synergy-card[data-type="origin"]::after {
+    background: var(--grad-cosmic);
+}
+
+.synergy-card[data-type="class"]::after {
+    background: var(--grad-nova);
+}
 
 .synergy-card:hover {
     transform: translateY(-2px);
@@ -783,9 +922,17 @@ body {
     height: 2px;
 }
 
-.augment-card[data-tier="silver"]::before { background: var(--aug-silver); }
-.augment-card[data-tier="gold"]::before { background: var(--aug-gold); }
-.augment-card[data-tier="prismatic"]::before { background: var(--aug-prismatic); }
+.augment-card[data-tier="silver"]::before {
+    background: var(--aug-silver);
+}
+
+.augment-card[data-tier="gold"]::before {
+    background: var(--aug-gold);
+}
+
+.augment-card[data-tier="prismatic"]::before {
+    background: var(--aug-prismatic);
+}
 
 .augment-card:hover {
     transform: translateY(-2px);
@@ -969,11 +1116,30 @@ body {
     flex-shrink: 0;
 }
 
-.item-card[data-category="component"] .item-category-badge { background: rgba(158, 158, 158, 0.15); color: var(--cost-1); }
-.item-card[data-category="normal"] .item-category-badge { background: rgba(123, 97, 255, 0.15); color: var(--accent-cosmic); }
-.item-card[data-category="radiant"] .item-category-badge { background: rgba(247, 201, 72, 0.15); color: var(--text-gold); }
-.item-card[data-category="artifact"] .item-category-badge { background: rgba(196, 113, 237, 0.15); color: var(--accent-nebula); }
-.item-card[data-category="special"] .item-category-badge { background: rgba(18, 216, 250, 0.15); color: var(--accent-nova); }
+.item-card[data-category="component"] .item-category-badge {
+    background: rgba(158, 158, 158, 0.15);
+    color: var(--cost-1);
+}
+
+.item-card[data-category="normal"] .item-category-badge {
+    background: rgba(123, 97, 255, 0.15);
+    color: var(--accent-cosmic);
+}
+
+.item-card[data-category="radiant"] .item-category-badge {
+    background: rgba(247, 201, 72, 0.15);
+    color: var(--text-gold);
+}
+
+.item-card[data-category="artifact"] .item-category-badge {
+    background: rgba(196, 113, 237, 0.15);
+    color: var(--accent-nebula);
+}
+
+.item-card[data-category="special"] .item-category-badge {
+    background: rgba(18, 216, 250, 0.15);
+    color: var(--accent-nova);
+}
 
 /* --- Gods Section --- */
 .gods-intro {
@@ -1374,21 +1540,65 @@ body {
         display: flex;
     }
 
-    .main-nav { padding: 0 20px; }
-    .section { padding: 60px 20px; }
-    .hero-section { padding: 100px 20px 60px; }
-    .hero-stats { gap: 24px; }
-    .champions-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
-    .synergies-grid { grid-template-columns: 1fr; }
-    .augments-grid { grid-template-columns: 1fr; }
-    .items-grid { grid-template-columns: 1fr; }
-    .gods-grid { grid-template-columns: 1fr; }
+    .main-nav {
+        padding: 0 20px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    .hero-section {
+        padding: 100px 20px 60px;
+    }
+
+    .hero-stats {
+        gap: 24px;
+    }
+
+    .champions-grid {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+        gap: 10px;
+    }
+
+    .synergies-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .augments-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .items-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gods-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 480px) {
-    .hero-stats { gap: 16px; }
-    .hero-stat-num { font-size: 28px; }
-    .champions-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; }
-    .champ-card { padding: 14px 10px; }
-    .champ-icon { width: 48px; height: 48px; font-size: 22px; }
+    .hero-stats {
+        gap: 16px;
+    }
+
+    .hero-stat-num {
+        font-size: 28px;
+    }
+
+    .champions-grid {
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        gap: 8px;
+    }
+
+    .champ-card {
+        padding: 14px 10px;
+    }
+
+    .champ-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
 }

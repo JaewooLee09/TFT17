@@ -7,16 +7,16 @@
 const CDN = {
     // Riot Data Dragon for champion squares (works reliably)
     ddragon: (name) => `https://ddragon.leagueoflegends.com/cdn/14.24.1/img/champion/${name}.png`,
-    
+
     // Synergy icons - use themed emojis as visual identifiers
     traitIcon: (emoji) => emoji,
-    
+
     // Item icons - use themed emojis  
     itemIcon: (emoji) => emoji,
-    
+
     // Augment icons - use themed emojis
     augmentIcon: (emoji) => emoji,
-    
+
     // God icons - use champion splash from ddragon
     godIcon: (name) => `https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${name}_0.jpg`,
 };
